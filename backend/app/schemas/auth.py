@@ -1,0 +1,13 @@
+from pydantic import BaseModel, EmailStr
+from app.schemas.user import UserResponse
+
+class LoginRequest(BaseModel):
+    email: str
+    password: str
+
+class TokenResponse(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+    # Frontend compatibility mappings
+    token: str
+    user: UserResponse

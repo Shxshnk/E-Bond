@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pg8000
+alembic
+pydantic
+pydantic-settings
+python-multipart
+pyjwt
+passlib[bcrypt]
+bcrypt
